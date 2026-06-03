@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌐 WeatherSphere India
 
 **A production-ready weather forecasting platform for all locations across India**
@@ -205,3 +206,6 @@ WeatherSphere India supports **every geocodeable location in India** via the Ope
 ---
 
 *WeatherSphere India © 2024 | Powered by OpenWeatherMap*
+=======
+# weather
+>>>>>>> 65687404fdd88844e109dbdf21696a12a4de8426
