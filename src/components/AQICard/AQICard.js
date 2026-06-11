@@ -16,7 +16,7 @@ const AQICard = ({ aqi, language }) => {
   }
 
   const { aqi: aqiValue } = aqi.main;
-  const { co, no, no2, o3, so2, pm2_5, pm10, nh3 } = aqi.components;
+  const { co, no2, o3, so2, pm2_5, pm10 } = aqi.components;
   const aqiInfo = getAQILabel(aqiValue);
 
   const aqiPercent = (aqiValue / 5) * 100;

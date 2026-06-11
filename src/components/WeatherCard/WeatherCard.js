@@ -9,7 +9,7 @@ import { addFavorite, removeFavorite, isFavorite } from '../../utils/storage';
 
 const WeatherCard = ({
   weather, language, currentLocation,
-  favorites, onFavoritesChange, showToast
+  onFavoritesChange, showToast
 }) => {
   if (!weather) return null;
 

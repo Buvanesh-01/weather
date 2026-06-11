@@ -123,12 +123,6 @@ const SearchBar = ({ onLocationSelect, language, showToast }) => {
     );
   };
 
-  const getStateLabel = (loc) => {
-    const parts = [loc.name];
-    if (loc.state) parts.push(loc.state);
-    if (loc.country) parts.push(loc.country);
-    return parts.join(', ');
-  };
 
   return (
     <div className="search-wrapper">

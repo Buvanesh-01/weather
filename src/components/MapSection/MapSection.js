@@ -2,8 +2,6 @@ import React, { useState } from 'react';
 import './MapSection.css';
 import { getTranslation } from '../../utils/translations';
 
-// API key for map tiles — same key as weatherApi.js
-const API_KEY = 'YOUR_OPENWEATHER_API_KEY';
 
 const MapSection = ({ lat, lon, language }) => {
   const [activeLayer, setActiveLayer] = useState('temp_new');
@@ -21,7 +19,6 @@ const MapSection = ({ lat, lon, language }) => {
 
   // Build OpenStreetMap + OWM overlay iframe URL
   const zoom = 8;
-  const tileLayer = `https://tile.openweathermap.org/map/${activeLayer}/{z}/{x}/{y}.png?appid=${API_KEY}`;
 
   // We'll use a direct iframe embed with OpenStreetMap + OWM tiles
   const iframeSrc = `https://openweathermap.org/weathermap?basemap=map&cities=true&layer=${activeLayer}&lat=${lat}&lon=${lon}&zoom=${zoom}`;

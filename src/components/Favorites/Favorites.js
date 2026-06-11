@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import './Favorites.css';
 import { removeFavorite } from '../../utils/storage';
 import { getTranslation } from '../../utils/translations';
